@@ -2,60 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 13h30 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTBF
-DTSTART:20261227T123000Z
-SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites femmes
-UID:f5ef3e8d-4540-46be-bd1b-eb38398035ab@f5ef.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20261222T134500Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Plage Cross à Hofstade 🇧🇪 (C1) - Élites hommes
-UID:f2c29147-18e9-42f4-8b3c-3e2206a2a6af@f2c2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20270101T134500Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
-UID:4279cdde-2af8-4ee4-a810-c69996dbbab4@4279.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20261223T134500Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Azencross à Loenhout 🇧🇪 (C1) - Élites hommes
-UID:f8fcefe3-f247-4317-85fd-13ba25dfd6f6@f8fc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 14h50 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTBF
-DTSTART:20261227T135000Z
-SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites hommes
-UID:0adaf50c-d739-4534-b73a-02a01c50fa87@0ada.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
 DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T124000Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
-UID:e5a906c7-3f9d-47be-aeea-6db177766ca8@e5a9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20261222T124000Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Plage Cross à Hofstade 🇧🇪 (C1) - Élites femmes
-UID:19846ca6-ff9f-46c2-b0f3-1b68170c272c@1984.org
+UID:038963d9-5f00-4797-a7d5-d00c422fb2f5@0389.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -63,6 +15,54 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20261223T124000Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Azencross à Loenhout 🇧🇪 (C1) - Élites femmes
-UID:f7143d75-ee09-4cbb-b216-9c3a76d1b8d4@f714.org
+UID:eb5064b9-38c5-4942-866b-ab8dae073c91@eb50.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 13h30 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTBF
+DTSTART:20261227T123000Z
+SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites femmes
+UID:bf3e1732-97c7-4070-a135-d2ae5028e04e@bf3e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20261222T134500Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Plage Cross à Hofstade 🇧🇪 (C1) - Élites hommes
+UID:8ba56270-2bbe-47b2-aaad-69e2158cfdfc@8ba5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20270101T134500Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
+UID:3ad3d1b6-8c08-4af6-8ec7-fc4bf7b28f2a@3ad3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20261222T124000Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Plage Cross à Hofstade 🇧🇪 (C1) - Élites femmes
+UID:429b2d19-541f-481c-96a1-964ee89c747c@429b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 14h50 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTBF
+DTSTART:20261227T135000Z
+SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites hommes
+UID:c22595c1-5cff-4dc9-a96b-a4828d9bac54@c225.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20261223T134500Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - Azencross à Loenhout 🇧🇪 (C1) - Élites hommes
+UID:66b56fca-f8f9-4d2c-b9c2-9f0a1d368f12@66b5.org
 END:VEVENT
 END:VCALENDAR
