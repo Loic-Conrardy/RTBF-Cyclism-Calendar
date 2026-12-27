@@ -7,15 +7,7 @@ DURATION:PT2H30M
 LOCATION:RTBF
 DTSTART:20261227T135000Z
 SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites hommes
-UID:38b9d6ed-bb45-4178-9f12-6ebe1019bb6a@38b9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 13h30 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTBF
-DTSTART:20261227T123000Z
-SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites femmes
-UID:f40849e8-3523-4d83-a40d-597eaca79475@f408.org
+UID:f42e5778-f885-46cd-8179-97aa8007d120@f42e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -23,7 +15,7 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T134500Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
-UID:a9e30141-2891-468e-9c11-66ae35f7cdb3@a9e3.org
+UID:c3566045-87c2-49ce-9f84-ac521e06b771@c356.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -31,6 +23,14 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T124000Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
-UID:475ef111-e1b2-4336-b49a-a8e2ad649dcd@475e.org
+UID:d0894137-3521-4930-8442-9b5e5047bed2@d089.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 13h30 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTBF
+DTSTART:20261227T123000Z
+SUMMARY:🚴‍♂️ [RTBF] Coupe du monde de cyclo-cross à Namur 🇧🇪 (CDM) - Élites femmes
+UID:29018105-5df0-4e13-8381-4dc5f7b865cf@2901.org
 END:VEVENT
 END:VCALENDAR
