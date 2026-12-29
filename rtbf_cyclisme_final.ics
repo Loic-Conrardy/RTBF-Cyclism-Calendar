@@ -2,19 +2,19 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20270101T134500Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
-UID:1812ef45-ca68-4b9c-a2d9-ee73852fdc68@1812.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
 DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T124000Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
-UID:e79f5294-0714-4a83-962c-401341ea46a2@e79f.org
+UID:2b40777d-7942-47d0-be52-7b104aff5644@2b40.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20270101T134500Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
+UID:6e737c6a-994f-43f2-9789-64aa59a242d7@6e73.org
 END:VEVENT
 END:VCALENDAR
