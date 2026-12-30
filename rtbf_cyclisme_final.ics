@@ -7,7 +7,7 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T124000Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
-UID:981df159-0e27-4c73-b660-ad00e2752ea7@981d.org
+UID:66d5bc24-bf17-42ae-9c73-159cff30f040@66d5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -15,6 +15,6 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T134500Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
-UID:74ca8478-5401-4106-9c1b-3c48249167e4@74ca.org
+UID:544f0cb8-8264-4f37-90f8-597ad3d3805b@544f.org
 END:VEVENT
 END:VCALENDAR
