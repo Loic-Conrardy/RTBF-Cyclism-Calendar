@@ -7,15 +7,7 @@ DURATION:PT2H30M
 LOCATION:RTBF
 DTSTART:20270109T135000Z
 SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites et espoirs femmes
-UID:6033e6e0-39c9-4244-8ab2-093cdc3a5435@6033.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
-DURATION:PT2H30M
-LOCATION:RTL
-DTSTART:20270101T124000Z
-SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
-UID:d7874c29-cb5d-427f-859e-2dbc1f2830da@d787.org
+UID:eee57fb9-556b-4abd-897c-c36127cb6479@eee5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h45 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -23,7 +15,15 @@ DURATION:PT2H30M
 LOCATION:RTL
 DTSTART:20270101T134500Z
 SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites hommes
-UID:c5c71e11-5ffc-485c-9d44-6e416aede862@c5c7.org
+UID:befffc23-14c4-4346-9109-137885280604@beff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Diffusion : Dès 13h40 sur RTL Club etRTL Play\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
+DURATION:PT2H30M
+LOCATION:RTL
+DTSTART:20270101T124000Z
+SUMMARY:🚴‍♂️ [RTL] Trophée X2O Badkamers - GP Sven Nys à Baal 🇧🇪 (C1) - Élites femmes
+UID:0ca1161d-2fc8-4897-be39-0005ff3c8e39@0ca1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h50 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
@@ -31,6 +31,6 @@ DURATION:PT2H30M
 LOCATION:RTBF
 DTSTART:20270110T135000Z
 SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites hommes
-UID:75bd3764-1745-4d71-982c-b7b64880916e@75bd.org
+UID:df2e2d0b-dcbd-4914-9068-159b39f5cf23@df2e.org
 END:VEVENT
 END:VCALENDAR
