@@ -5,16 +5,16 @@ BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h50 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
 DURATION:PT2H30M
 LOCATION:RTBF
-DTSTART:20270110T135000Z
-SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites hommes
-UID:1d0b2332-6c07-43b4-80a0-09d01955dca2@1d0b.org
+DTSTART:20270109T135000Z
+SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites et espoirs femmes
+UID:a4bd0496-0767-43a3-8b75-cc0cc8defacc@a4bd.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Diffusion : Dès 14h50 sur Tipik etRTBF Auvio\nSource : https://cyclismerevue.be/programme-tv-cyclisme/
 DURATION:PT2H30M
 LOCATION:RTBF
-DTSTART:20270109T135000Z
-SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites et espoirs femmes
-UID:8fdd7894-9d1e-47a0-81e2-9f2e3bf377e3@8fdd.org
+DTSTART:20270110T135000Z
+SUMMARY:🚴‍♂️ [RTBF] Championnats de Belgique de cyclo-cross à Bilzen-Hoeselt 🇧🇪 (CN) - Élites hommes
+UID:ad170dbe-8f05-4dc9-8a6a-a45fced07d58@ad17.org
 END:VEVENT
 END:VCALENDAR
